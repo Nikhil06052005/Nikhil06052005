@@ -9,7 +9,7 @@
 ╚═╝  ╚═══╝╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝╚══════╝
 ```
 
-# Hey, I'm Nikhil Kashyap 👋
+# Hey, I'm Nikhil Dhuriya 👋
 
 **Full-Stack Web Developer** · Building digital products that *perform, scale, and impress.*
 
